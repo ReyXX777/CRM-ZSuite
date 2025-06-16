@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AttendanceTrackerDialog</class>
+ <widget class="QDialog" name="AttendanceTrackerDialog">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>800</width><height>500</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Attendance Tracker</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+
+   <!-- Image Label -->
+   <item>
+    <widget class="QLabel" name="labelImage">
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+     <property name="pixmap">
+      <pixmap>:/icons/assets/icon/crm.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+
+   <!-- Rest of the UI -->
+   <item><widget class="QLabel" name="labelDate"><property name="text"><string>Select Date:</string></property></widget></item>
+   <item><widget class="QDateEdit" name="dateEditSelectDate"/></item>
+   <item><widget class="QTableWidget" name="tableWidgetAttendance"/></item>
+   <item><widget class="QPushButton" name="pushButtonMark"><property name="text"><string>Mark Attendance</string></property></widget></item>
+
+  </layout>
+ </widget>
+ <resources>
+  <include location="resources.qrc"/>
+ </resources>
+ <connections/>
+</ui>

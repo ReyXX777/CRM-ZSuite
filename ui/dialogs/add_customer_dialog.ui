@@ -1,0 +1,44 @@
+<!-- File: ui/dialogs/add_customer_dialog.ui -->
+
+<ui version="4.0">
+ <class>AddCustomerDialog</class>
+ <widget class="QDialog" name="AddCustomerDialog">
+  <property name="windowTitle">
+   <string>Add Customer</string>
+  </property>
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>400</width><height>250</height></rect>
+  </property>
+  <layout class="QFormLayout" name="formLayout">
+   <item row="0" column="0">
+    <widget class="QLabel" name="lblName">
+     <property name="text">
+      <string>Name</string>
+     </property>
+    </widget>
+   </item>
+   <item row="0" column="1">
+    <widget class="QLineEdit" name="lineEditName"/>
+   </item>
+   <item row="1" column="0">
+    <widget class="QLabel" name="lblPhone">
+     <property name="text">
+      <string>Phone</string>
+     </property>
+    </widget>
+   </item>
+   <item row="1" column="1">
+    <widget class="QLineEdit" name="lineEditPhone"/>
+   </item>
+   <item row="2" column="0" colspan="2">
+    <widget class="QPushButton" name="btnSubmit">
+     <property name="text">
+      <string>Submit</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

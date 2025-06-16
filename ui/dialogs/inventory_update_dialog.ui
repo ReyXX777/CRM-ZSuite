@@ -1,0 +1,56 @@
+<!-- File: ui/dialogs/inventory_update_dialog.ui -->
+<ui version="4.0">
+ <class>InventoryUpdateDialog</class>
+ <widget class="QDialog" name="InventoryUpdateDialog">
+  <property name="windowTitle">
+   <string>Update Inventory</string>
+  </property>
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>400</width><height>250</height></rect>
+  </property>
+  <layout class="QFormLayout" name="formLayout">
+   <item row="0" column="0">
+    <widget class="QLabel" name="lblItemName">
+     <property name="text">
+      <string>Item Name</string>
+     </property>
+    </widget>
+   </item>
+   <item row="0" column="1">
+    <widget class="QLineEdit" name="lineEditItemName"/>
+   </item>
+   <item row="1" column="0">
+    <widget class="QLabel" name="lblQuantity">
+     <property name="text">
+      <string>Quantity</string>
+     </property>
+    </widget>
+   </item>
+   <item row="1" column="1">
+    <widget class="QSpinBox" name="spinBoxQuantity"/>
+   </item>
+   <item row="2" column="0">
+    <widget class="QLabel" name="lblUnitCost">
+     <property name="text">
+      <string>Unit Cost</string>
+     </property>
+    </widget>
+   </item>
+   <item row="2" column="1">
+    <widget class="QDoubleSpinBox" name="doubleSpinBoxUnitCost"/>
+   </item>
+   <item row="3" column="0" colspan="2">
+    <widget class="QDialogButtonBox" name="buttonBox"> <!-- This is the QDialogButtonBox that the .py file expects -->
+     <property name="orientation">
+      <enum>Qt::Horizontal</enum>
+     </property>
+     <property name="standardButtons">
+      <set>QDialogButtonBox::Cancel|QDialogButtonBox::Ok</set>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

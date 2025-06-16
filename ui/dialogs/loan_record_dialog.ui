@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>LoanRecordDialog</class>
+ <widget class="QDialog" name="LoanRecordDialog">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>800</width><height>500</height></rect> </property>
+  <property name="windowTitle">
+   <string>Loan Record</string>
+  </property>
+  <layout class="QFormLayout" name="formLayout">
+   <item row="0" column="0"><widget class="QLabel" name="labelEmployee"><property name="text"><string>Employee:</string></property></widget></item>
+   <item row="0" column="1"><widget class="QComboBox" name="comboBoxEmployee"/></item>
+
+   <item row="1" column="0"><widget class="QLabel" name="labelAmount"><property name="text"><string>Loan Amount:</string></property></widget></item>
+   <item row="1" column="1"><widget class="QDoubleSpinBox" name="doubleSpinBoxAmount">
+    <property name="maximum"><double>99999999.99</double></property>
+   </widget></item>
+
+   <item row="2" column="0"><widget class="QLabel" name="labelLoanDate"><property name="text"><string>Loan Date:</string></property></widget></item>
+   <item row="2" column="1"><widget class="QDateEdit" name="dateEditLoanDate">
+    <property name="calendarPopup"><bool>true</bool></property>
+   </widget></item>
+
+   <item row="3" column="0"><widget class="QLabel" name="labelInterestRate"><property name="text"><string>Interest Rate (%):</string></property></widget></item>
+   <item row="3" column="1"><widget class="QDoubleSpinBox" name="doubleSpinBoxInterest">
+    <property name="maximum"><double>100.00</double></property>
+    <property name="suffix"><string> %</string></property>
+   </widget></item>
+
+   <item row="4" column="0"><widget class="QLabel" name="labelDuration"><property name="text"><string>Duration (Months):</string></property></widget></item>
+   <item row="4" column="1"><widget class="QLineEdit" name="lineEditDuration"/></item>
+
+   <item row="5" column="0"><widget class="QLabel" name="labelLoanType"><property name="text"><string>Loan Type:</string></property></widget></item>
+   <item row="5" column="1"><widget class="QComboBox" name="comboBoxLoanType">
+    <item><property name="text"><string>Advance</string></property></item>
+    <item><property name="text"><string>Emergency</string></property></item>
+    <item><property name="text"><string>Salary Advance</string></property></item>
+   </widget></item>
+
+   <item row="6" column="0"><widget class="QLabel" name="labelReason"><property name="text"><string>Reason:</string></property></widget></item>
+   <item row="6" column="1"><widget class="QTextEdit" name="textEditReason"/></item>
+
+   <item row="7" column="1">
+    <widget class="QPushButton" name="pushButtonRecord">
+     <property name="text"><string>Record Loan</string></property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

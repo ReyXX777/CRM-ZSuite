@@ -1,0 +1,51 @@
+<!-- gst_invoice_dialog.ui -->
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>GstInvoiceDialog</class>
+ <widget class="QDialog" name="GstInvoiceDialog">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>450</width><height>350</height></rect>
+  </property>
+  <property name="windowTitle"><string>GST Invoice</string></property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+
+   <item>
+    <widget class="QLabel" name="labelInvoiceNumber">
+     <property name="text"><string>Invoice Number:</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="lineEditInvoiceNumber"/>
+   </item>
+
+   <item>
+    <widget class="QLabel" name="labelCustomerGST">
+     <property name="text"><string>Customer GSTIN:</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="lineEditGSTIN"/>
+   </item>
+
+   <item>
+    <widget class="QLabel" name="labelAmount">
+     <property name="text"><string>Amount:</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QDoubleSpinBox" name="doubleSpinBoxAmount">
+     <property name="maximum"><double>1000000.00</double></property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QPushButton" name="pushButtonGenerate">
+     <property name="text"><string>Generate Invoice</string></property>
+    </widget>
+   </item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

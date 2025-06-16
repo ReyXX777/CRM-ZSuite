@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>TaskAssignmentDialog</class>
+ <widget class="QDialog" name="TaskAssignmentDialog">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>800</width><height>500</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Task Assignment</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item><widget class="QLabel" name="labelEmployee"><property name="text"><string>Assign To:</string></property></widget></item>
+   <item><widget class="QComboBox" name="comboBoxEmployee"/></item>
+   <item><widget class="QLabel" name="labelTask"><property name="text"><string>Task Description:</string></property></widget></item>
+   <item><widget class="QTextEdit" name="textEditTask"/></item>
+   <item><widget class="QLabel" name="labelDeadline"><property name="text"><string>Deadline:</string></property></widget></item>
+   <item><widget class="QDateEdit" name="dateEditDeadline"/></item>
+   <item><widget class="QPushButton" name="pushButtonAssign"><property name="text"><string>Assign</string></property></widget></item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>CreateTemplateDialog</class>
+ <widget class="QDialog" name="CreateTemplateDialog">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>420</width><height>280</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Create Template</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item><widget class="QLabel" name="labelTemplateName"><property name="text"><string>Template Name:</string></property></widget></item>
+   <item><widget class="QLineEdit" name="lineEditTemplateName"/></item>
+   <item><widget class="QLabel" name="labelTemplateContent"><property name="text"><string>Content:</string></property></widget></item>
+   <item><widget class="QTextEdit" name="textEditContent"/></item>
+   <item><widget class="QPushButton" name="pushButtonCreate"><property name="text"><string>Create</string></property></widget></item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

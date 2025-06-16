@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>OverdraftStatusDialog</class>
+ <widget class="QDialog" name="OverdraftStatusDialog">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>800</width><height>500</height></rect>
+  </property>
+  <property name="windowTitle"><string>Overdraft Status</string></property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+
+   <item>
+    <widget class="QLabel" name="labelCustomer">
+     <property name="text"><string>Customer Name:</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="lineEditCustomer"/>
+   </item>
+
+   <item>
+    <widget class="QLabel" name="labelOverdraftLimit">
+     <property name="text"><string>Overdraft Limit:</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QDoubleSpinBox" name="doubleSpinBoxLimit">
+     <property name="maximum"><double>1000000.00</double></property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QLabel" name="labelStatus">
+     <property name="text"><string>Status:</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QComboBox" name="comboBoxStatus">
+     <item><property name="text"><string>Active</string></property></item>
+     <item><property name="text"><string>Inactive</string></property></item>
+     <item><property name="text"><string>Suspended</string></property></item>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QPushButton" name="pushButtonUpdate">
+     <property name="text"><string>Update Status</string></property>
+    </widget>
+   </item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ScanInvoiceDialog</class>
+ <widget class="QDialog" name="ScanInvoiceDialog">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>800</width><height>500</height></rect>
+  </property>
+  <property name="windowTitle"><string>Scan Invoice</string></property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+
+   <item>
+    <widget class="QLabel" name="labelSelectFile">
+     <property name="text"><string>Select Invoice File:</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="lineEditFilePath"/>
+   </item>
+   <item>
+    <widget class="QPushButton" name="pushButtonBrowse">
+     <property name="text"><string>Browse</string></property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QPushButton" name="pushButtonScan">
+     <property name="text"><string>Scan Now</string></property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QLabel" name="labelStatus">
+     <property name="text"><string>Status: Waiting</string></property>
+    </widget>
+   </item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

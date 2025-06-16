@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VendorPayoutDialog</class>
+ <widget class="QDialog" name="VendorPayoutDialog">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>800</width><height>500</height></rect>
+  </property>
+  <property name="windowTitle"><string>Vendor Payout</string></property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+
+   <item>
+    <widget class="QLabel" name="labelVendorName">
+     <property name="text"><string>Vendor Name:</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="lineEditVendorName"/>
+   </item>
+
+   <item>
+    <widget class="QLabel" name="labelAmount">
+     <property name="text"><string>Amount:</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QDoubleSpinBox" name="doubleSpinBoxAmount">
+     <property name="maximum"><double>999999.99</double></property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QLabel" name="labelDueDate">
+     <property name="text"><string>Due Date:</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QDateEdit" name="dateEditDue">
+     <property name="calendarPopup"><bool>true</bool></property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QPushButton" name="pushButtonSubmit">
+     <property name="text"><string>Submit Payout</string></property>
+    </widget>
+   </item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

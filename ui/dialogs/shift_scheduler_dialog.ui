@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ShiftSchedulerDialog</class>
+ <widget class="QDialog" name="ShiftSchedulerDialog">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>800</width><height>500</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Shift Scheduler</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item><widget class="QLabel" name="labelDate"><property name="text"><string>Select Date:</string></property></widget></item>
+   <item><widget class="QDateEdit" name="dateEditDate"/></item>
+   <item><widget class="QLabel" name="labelEmployee"><property name="text"><string>Select Employee:</string></property></widget></item>
+   <item><widget class="QComboBox" name="comboBoxEmployee"/></item>
+   <item><widget class="QLabel" name="labelShift"><property name="text"><string>Shift:</string></property></widget></item>
+   <item><widget class="QComboBox" name="comboBoxShift">
+     <item><property name="text"><string>Morning</string></property></item>
+     <item><property name="text"><string>Afternoon</string></property></item>
+     <item><property name="text"><string>Night</string></property></item>
+   </widget></item>
+   <item><widget class="QPushButton" name="pushButtonSchedule"><property name="text"><string>Schedule</string></property></widget></item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

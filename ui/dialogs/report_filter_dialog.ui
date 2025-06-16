@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ReportFilterDialog</class>
+ <widget class="QDialog" name="ReportFilterDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Filter Reports</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+
+   <item>
+    <widget class="QLabel" name="labelFromDate">
+     <property name="text">
+      <string>From Date:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QDateEdit" name="dateEditFrom">
+     <property name="calendarPopup">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QLabel" name="labelToDate">
+     <property name="text">
+      <string>To Date:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QDateEdit" name="dateEditTo">
+     <property name="calendarPopup">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QLabel" name="labelReportType">
+     <property name="text">
+      <string>Report Type:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QComboBox" name="comboBoxReportType">
+     <item>
+      <property name="text">
+       <string>Sales</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Inventory</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Billing</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Employee</string>
+      </property>
+     </item>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QLabel" name="labelDepartment">
+     <property name="text">
+      <string>Department:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QComboBox" name="comboBoxDepartment">
+     <item>
+      <property name="text">
+       <string>All</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Kitchen</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Service</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Accounts</string>
+      </property>
+     </item>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QPushButton" name="pushButtonApply">
+     <property name="text">
+      <string>Apply Filters</string>
+     </property>
+    </widget>
+   </item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

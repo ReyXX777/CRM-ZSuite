@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>LeaveManagerDialog</class>
+ <widget class="QDialog" name="LeaveManagerDialog">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>500</width><height>400</height></rect> </property>
+  <property name="windowTitle">
+   <string>Leave Manager</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item><widget class="QLabel" name="labelEmployee"><property name="text"><string>Select Employee:</string></property></widget></item>
+   <item><widget class="QComboBox" name="comboBoxEmployee"/></item>
+
+   <item><widget class="QLabel" name="labelLeaveType"><property name="text"><string>Leave Type:</string></property></widget></item>
+   <item><widget class="QComboBox" name="comboBoxLeaveType">
+    <item><property name="text"><string>Sick Leave</string></property></item>
+    <item><property name="text"><string>Casual Leave</string></property></item>
+    <item><property name="text"><string>Annual Leave</string></property></item>
+    <item><property name="text"><string>Unpaid Leave</string></property></item>
+   </widget></item>
+
+   <item><widget class="QLabel" name="labelStartDate"><property name="text"><string>Start Date:</string></property></widget></item>
+   <item><widget class="QDateEdit" name="dateEditStartDate">
+    <property name="calendarPopup"><bool>true</bool></property>
+   </widget></item>
+
+   <item><widget class="QLabel" name="labelEndDate"><property name="text"><string>End Date:</string></property></widget></item>
+   <item><widget class="QDateEdit" name="dateEditEndDate">
+    <property name="calendarPopup"><bool>true</bool></property>
+   </widget></item>
+
+   <item><widget class="QLabel" name="labelReason"><property name="text"><string>Reason:</string></property></widget></item>
+   <item><widget class="QTextEdit" name="textEditReason"/></item>
+
+   <item><widget class="QLabel" name="labelStatus"><property name="text"><string>Status:</string></property></widget></item>
+   <item><widget class="QComboBox" name="comboBoxStatus">
+    <item><property name="text"><string>Pending</string></property></item>
+    <item><property name="text"><string>Approved</string></property></item>
+    <item><property name="text"><string>Rejected</string></property></item>
+   </widget></item>
+
+   <item>
+    <widget class="QPushButton" name="pushButtonApply">
+     <property name="text"><string>Apply Leave</string></property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

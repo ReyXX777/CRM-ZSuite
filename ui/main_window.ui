@@ -1,0 +1,564 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+  <class>MainWindow</class>
+  <widget class="QMainWindow" name="MainWindow">
+    <property name="geometry">
+      <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>1200</width>
+        <height>800</height>
+      </rect>
+    </property>
+    <property name="minimumSize">
+      <size>
+        <width>1000</width>
+        <height>600</height>
+      </size>
+    </property>
+    <property name="windowTitle">
+      <string>Restaurant CRM - Comprehensive Management Suite</string>
+    </property>
+    <property name="windowIcon">
+      <iconset>
+        <normaloff>assets/icons/restaurant.png</normaloff>
+      </iconset>
+    </property>
+    <property name="styleSheet">
+      <string notr="true">
+        QMainWindow {
+            background: black;
+            color: white;
+        }
+        
+        QWidget#centralwidget {
+            background: transparent;
+        }
+        
+        QLabel#headerLabel {
+            background: qlineargradient(x1:0, y1:0, x2:1, y2:0, 
+                        stop:0 rgba(231, 76, 60, 150), stop:1 rgba(192, 57, 43, 150));
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 10px;
+            font-size: 28px;
+            font-weight: bold;
+            color: white;
+        }
+        
+        QPushButton {
+            background: qlineargradient(x1:0, y1:0, x2:0, y2:1, 
+                        stop:0 rgba(231, 76, 60, 180), stop:1 rgba(192, 57, 43, 180));
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            color: white;
+            font-size: 18px;
+            font-weight: 600;
+            padding: 15px 20px;
+            margin: 5px;
+            text-align: left;
+        }
+        
+        QPushButton:hover {
+            background: qlineargradient(x1:0, y1:0, x2:0, y2:1, 
+                        stop:0 rgba(231, 76, 60, 220), stop:1 rgba(192, 57, 43, 220));
+            border: 2px solid rgba(255, 255, 255, 0.4);
+            transform: scale(1.02);
+        }
+        
+        QPushButton:pressed {
+            background: qlineargradient(x1:0, y1:0, x2:0, y2:1, 
+                        stop:0 rgba(192, 57, 43, 200), stop:1 rgba(231, 76, 60, 200));
+            border: 2px solid rgba(255, 255, 255, 0.6);
+        }
+        
+        QPushButton#btnOpenCustomerDialog {
+            background: qlineargradient(x1:0, y1:0, x2:0, y2:1, 
+                        stop:0 rgba(231, 76, 60, 180), stop:1 rgba(192, 57, 43, 180));
+        }
+        
+        QPushButton#btnOpenCustomerDialog:hover {
+            background: qlineargradient(x1:0, y1:0, x2:0, y2:1, 
+                        stop:0 rgba(231, 76, 60, 220), stop:1 rgba(192, 57, 43, 220));
+        }
+        
+        QPushButton#btnOpenInventoryDialog {
+            background: qlineargradient(x1:0, y1:0, x2:0, y2:1, 
+                        stop:0 rgba(231, 76, 60, 180), stop:1 rgba(192, 57, 43, 180));
+        }
+        
+        QPushButton#btnOpenInventoryDialog:hover {
+            background: qlineargradient(x1:0, y1:0, x2:0, y2:1, 
+                        stop:0 rgba(231, 76, 60, 220), stop:1 rgba(192, 57, 43, 220));
+        }
+        
+        QPushButton#btnOpenBillingDialog {
+            background: qlineargradient(x1:0, y1:0, x2:0, y2:1, 
+                        stop:0 rgba(231, 76, 60, 180), stop:1 rgba(192, 57, 43, 180));
+        }
+        
+        QPushButton#btnOpenBillingDialog:hover {
+            background: qlineargradient(x1:0, y1:0, x2:0, y2:1, 
+                        stop:0 rgba(231, 76, 60, 220), stop:1 rgba(192, 57, 43, 220));
+        }
+        
+        QPushButton#btnOpenReportsDialog {
+            background: qlineargradient(x1:0, y1:0, x2:0, y2:1, 
+                        stop:0 rgba(231, 76, 60, 180), stop:1 rgba(192, 57, 43, 180));
+        }
+        
+        QPushButton#btnOpenReportsDialog:hover {
+            background: qlineargradient(x1:0, y1:0, x2:0, y2:1, 
+                        stop:0 rgba(231, 76, 60, 220), stop:1 rgba(192, 57, 43, 220));
+        }
+        
+        QGroupBox {
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            border-radius: 15px;
+            margin: 15px 5px;
+            padding-top: 25px;
+            font-size: 28px;
+            font-weight: bold;
+            color: white;
+        }
+        
+        QGroupBox::title {
+            subcontrol-origin: margin;
+            left: 20px;
+            padding: 5px 15px;
+            background: qlineargradient(x1:0, y1:0, x2:1, y2:0, 
+                        stop:0 rgba(231, 76, 60, 200), stop:1 rgba(192, 57, 43, 200));
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 8px;
+            color: white;
+        }
+        
+        QPushButton#btnSettings {
+            background: qlineargradient(x1:0, y1:0, x2:0, y2:1, 
+                        stop:0 rgba(231, 76, 60, 180), stop:1 rgba(192, 57, 43, 180));
+            font-size: 26px;
+            min-height: 50px;
+        }
+        
+        QPushButton#btnSettings:hover {
+            background: qlineargradient(x1:0, y1:0, x2:0, y2:1, 
+                        stop:0 rgba(231, 76, 60, 220), stop:1 rgba(192, 57, 43, 220));
+        }
+      </string>
+    </property>
+    <widget class="QWidget" name="centralwidget">
+      <layout class="QVBoxLayout" name="verticalLayout">
+        <property name="spacing">
+          <number>20</number>
+        </property>
+        <property name="leftMargin">
+          <number>30</number>
+        </property>
+        <property name="topMargin">
+          <number>25</number>
+        </property>
+        <property name="rightMargin">
+          <number>30</number>
+        </property>
+        <property name="bottomMargin">
+          <number>25</number>
+        </property>
+        <item>
+          <widget class="QLabel" name="headerLabel">
+            <property name="text">
+              <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:32pt; font-weight:700;&quot;&gt;🍽️ Restaurant CRM&lt;/span&gt;&lt;/p&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:16pt; font-weight:400; color:#ecf0f1;&quot;&gt;Comprehensive Management Suite&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+            </property>
+            <property name="alignment">
+              <set>Qt::AlignCenter</set>
+            </property>
+            <property name="wordWrap">
+              <bool>true</bool>
+            </property>
+            <property name="margin">
+              <number>20</number>
+            </property>
+          </widget>
+        </item>
+        <item>
+          <layout class="QGridLayout" name="mainButtonsLayout">
+            <property name="spacing">
+              <number>15</number>
+            </property>
+            <item row="0" column="0">
+              <widget class="QPushButton" name="btnOpenCustomerDialog">
+                <property name="minimumSize">
+                  <size>
+                    <width>250</width>
+                    <height>100</height>
+                  </size>
+                </property>
+                <property name="text">
+                  <string>👥 Manage Customers
+Customer database, loyalty programs, preferences</string>
+                </property>
+                <property name="icon">
+                  <iconset>
+                    <normaloff>assets/icons/crm.png</normaloff>
+                  </iconset>
+                </property>
+                <property name="iconSize">
+                  <size>
+                    <width>40</width>
+                    <height>40</height>
+                  </size>
+                </property>
+                <property name="toolTip">
+                  <string>Access customer relationship management tools</string>
+                </property>
+              </widget>
+            </item>
+            <item row="0" column="1">
+              <widget class="QPushButton" name="btnOpenInventoryDialog">
+                <property name="minimumSize">
+                  <size>
+                    <width>250</width>
+                    <height>100</height>
+                  </size>
+                </property>
+                <property name="text">
+                  <string>📦 Manage Inventory
+Stock levels, suppliers, purchase orders</string>
+                </property>
+                <property name="icon">
+                  <iconset>
+                    <normaloff>assets/icons/inventory.png</normaloff>
+                  </iconset>
+                </property>
+                <property name="iconSize">
+                  <size>
+                    <width>40</width>
+                    <height>40</height>
+                  </size>
+                </property>
+                <property name="toolTip">
+                  <string>Monitor and manage restaurant inventory</string>
+                </property>
+              </widget>
+            </item>
+            <item row="1" column="0">
+              <widget class="QPushButton" name="btnOpenBillingDialog">
+                <property name="minimumSize">
+                  <size>
+                    <width>250</width>
+                    <height>100</height>
+                  </size>
+                </property>
+                <property name="text">
+                  <string>💳 Process Billing
+Payments, invoices, financial transactions</string>
+                </property>
+                <property name="icon">
+                  <iconset>
+                    <normaloff>assets/icons/billing.png</normaloff>
+                  </iconset>
+                </property>
+                <property name="iconSize">
+                  <size>
+                    <width>40</width>
+                    <height>40</height>
+                  </size>
+                </property>
+                <property name="toolTip">
+                  <string>Handle billing and payment processing</string>
+                </property>
+              </widget>
+            </item>
+            <item row="1" column="1">
+              <widget class="QPushButton" name="btnOpenReportsDialog">
+                <property name="minimumSize">
+                  <size>
+                    <width>250</width>
+                    <height>100</height>
+                  </size>
+                </property>
+                <property name="text">
+                  <string>📊 View Reports
+Analytics, insights, business intelligence</string>
+                </property>
+                <property name="icon">
+                  <iconset>
+                    <normaloff>assets/icons/reports.png</normaloff>
+                  </iconset>
+                </property>
+                <property name="iconSize">
+                  <size>
+                    <width>40</width>
+                    <height>40</height>
+                  </size>
+                </property>
+                <property name="toolTip">
+                  <string>Generate and view business reports</string>
+                </property>
+              </widget>
+            </item>
+          </layout>
+        </item>
+        <item>
+          <spacer name="verticalSpacer">
+            <property name="orientation">
+              <enum>Qt::Vertical</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+              <size>
+                <width>20</width>
+                <height>30</height>
+              </size>
+            </property>
+          </spacer>
+        </item>
+        <item>
+          <widget class="QGroupBox" name="hrmsGroupBox">
+            <property name="title">
+              <string>👨‍💼 Human Resources Management System</string>
+            </property>
+            <property name="minimumSize">
+              <size>
+                <width>0</width>
+                <height>200</height>
+              </size>
+            </property>
+            <layout class="QGridLayout" name="gridLayout">
+              <property name="spacing">
+                <number>12</number>
+              </property>
+              <property name="leftMargin">
+                <number>20</number>
+              </property>
+              <property name="topMargin">
+                <number>20</number>
+              </property>
+              <property name="rightMargin">
+                <number>20</number>
+              </property>
+              <property name="bottomMargin">
+                <number>20</number>
+              </property>
+              <item row="0" column="0">
+                <widget class="QPushButton" name="btnManageEmployees">
+                  <property name="minimumSize">
+                    <size>
+                      <width>180</width>
+                      <height>60</height>
+                    </size>
+                  </property>
+                  <property name="text">
+                    <string>👨‍💼 Employees
+Staff management</string>
+                  </property>
+                  <property name="icon">
+                    <iconset>
+                      <normaloff>assets/icons/hrms.png</normaloff>
+                    </iconset>
+                  </property>
+                  <property name="iconSize">
+                    <size>
+                      <width>28</width>
+                      <height>28</height>
+                    </size>
+                  </property>
+                  <property name="toolTip">
+                    <string>Manage employee records and information</string>
+                  </property>
+                </widget>
+              </item>
+              <item row="0" column="1">
+                <widget class="QPushButton" name="btnTrackAttendance">
+                  <property name="minimumSize">
+                    <size>
+                      <width>180</width>
+                      <height>60</height>
+                    </size>
+                  </property>
+                  <property name="text">
+                    <string>⏰ Attendance
+Time tracking</string>
+                  </property>
+                  <property name="icon">
+                    <iconset>
+                      <normaloff>assets/icons/attendance.png</normaloff>
+                    </iconset>
+                  </property>
+                  <property name="iconSize">
+                    <size>
+                      <width>28</width>
+                      <height>28</height>
+                    </size>
+                  </property>
+                  <property name="toolTip">
+                    <string>Track employee attendance and working hours</string>
+                  </property>
+                </widget>
+              </item>
+              <item row="0" column="2">
+                <widget class="QPushButton" name="btnGeneratePayroll">
+                  <property name="minimumSize">
+                    <size>
+                      <width>180</width>
+                      <height>60</height>
+                    </size>
+                  </property>
+                  <property name="text">
+                    <string>💰 Payroll
+Salary processing</string>
+                  </property>
+                  <property name="icon">
+                    <iconset>
+                      <normaloff>assets/icons/payroll.png</normaloff>
+                    </iconset>
+                  </property>
+                  <property name="iconSize">
+                    <size>
+                      <width>28</width>
+                      <height>28</height>
+                    </size>
+                  </property>
+                  <property name="toolTip">
+                    <string>Generate payroll and manage salaries</string>
+                  </property>
+                </widget>
+              </item>
+              <item row="1" column="0">
+                <widget class="QPushButton" name="btnScheduleShifts">
+                  <property name="minimumSize">
+                    <size>
+                      <width>180</width>
+                      <height>60</height>
+                    </size>
+                  </property>
+                  <property name="text">
+                    <string>🔄 Shifts
+Work scheduling</string>
+                  </property>
+                  <property name="icon">
+                    <iconset>
+                      <normaloff>assets/icons/shifts.png</normaloff>
+                    </iconset>
+                  </property>
+                  <property name="iconSize">
+                    <size>
+                      <width>28</width>
+                      <height>28</height>
+                    </size>
+                  </property>
+                  <property name="toolTip">
+                    <string>Schedule and manage employee shifts</string>
+                  </property>
+                </widget>
+              </item>
+              <item row="1" column="1">
+                <widget class="QPushButton" name="btnManageLeave">
+                  <property name="minimumSize">
+                    <size>
+                      <width>180</width>
+                      <height>60</height>
+                    </size>
+                  </property>
+                  <property name="text">
+                    <string>🏖️ Leave
+Time off requests</string>
+                  </property>
+                  <property name="icon">
+                    <iconset>
+                      <normaloff>assets/icons/leave.png</normaloff>
+                    </iconset>
+                  </property>
+                  <property name="iconSize">
+                    <size>
+                      <width>28</width>
+                      <height>28</height>
+                    </size>
+                  </property>
+                  <property name="toolTip">
+                    <string>Manage employee leave requests and approvals</string>
+                  </property>
+                </widget>
+              </item>
+              <item row="1" column="2">
+                <widget class="QPushButton" name="btnRecordLoans">
+                  <property name="minimumSize">
+                    <size>
+                      <width>180</width>
+                      <height>60</height>
+                    </size>
+                  </property>
+                  <property name="text">
+                    <string>🏦 Loans
+Financial assistance</string>
+                  </property>
+                  <property name="icon">
+                    <iconset>
+                      <normaloff>assets/icons/loan.png</normaloff>
+                    </iconset>
+                  </property>
+                  <property name="iconSize">
+                    <size>
+                      <width>28</width>
+                      <height>28</height>
+                    </size>
+                  </property>
+                  <property name="toolTip">
+                    <string>Record and manage employee loans</string>
+                  </property>
+                </widget>
+              </item>
+            </layout>
+          </widget>
+        </item>
+        <item>
+          <spacer name="bottomSpacer">
+            <property name="orientation">
+              <enum>Qt::Vertical</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+              <size>
+                <width>20</width>
+                <height>20</height>
+              </size>
+            </property>
+          </spacer>
+        </item>
+        <item>
+          <widget class="QPushButton" name="btnSettings">
+            <property name="text">
+              <string>⚙️ System Settings &amp; Configuration</string>
+            </property>
+            <property name="icon">
+              <iconset>
+                <normaloff>assets/icons/admin.png</normaloff>
+              </iconset>
+            </property>
+            <property name="iconSize">
+              <size>
+                <width>32</width>
+                <height>32</height>
+              </size>
+            </property>
+            <property name="toolTip">
+              <string>Access system settings and configuration options</string>
+            </property>
+          </widget>
+        </item>
+      </layout>
+    </widget>
+    <widget class="QMenuBar" name="menubar">
+      <property name="geometry">
+        <rect>
+          <x>0</x>
+          <y>0</y>
+          <width>1200</width>
+          <height>22</height>
+        </rect>
+      </property>
+    </widget>
+    <widget class="QStatusBar" name="statusbar"/>
+  </widget>
+  <resources/>
+  <connections/>
+</ui>

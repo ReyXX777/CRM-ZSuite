@@ -1,0 +1,8 @@
+<!DOCTYPE RCC><RCC version="1.0">
+<qresource prefix="/">
+    <file>assets/icons/inventory.png</file>
+    <file>assets/icons/crm.png</file>
+    <file>assets/icons/crm.jpeg</file>
+    
+</qresource>
+</RCC>

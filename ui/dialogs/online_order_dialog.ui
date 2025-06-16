@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>OnlineOrderDialog</class>
+ <widget class="QDialog" name="OnlineOrderDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Online Order</string>
+  </property>
+
+  <layout class="QVBoxLayout" name="verticalLayout">
+
+   <item>
+    <widget class="QLabel" name="labelCustomerName">
+     <property name="text">
+      <string>Customer Name:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="lineEditCustomerName"/>
+   </item>
+
+   <item>
+    <widget class="QLabel" name="labelOrderItems">
+     <property name="text">
+      <string>Order Items:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QTextEdit" name="textEditOrderItems"/>
+   </item>
+
+   <item>
+    <widget class="QLabel" name="labelDeliveryMode">
+     <property name="text">
+      <string>Delivery Mode:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QComboBox" name="comboBoxDeliveryMode">
+     <item>
+      <property name="text">
+       <string>Home Delivery</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Pick Up</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Dine-In</string>
+      </property>
+     </item>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QCheckBox" name="checkBoxPaymentReceived">
+     <property name="text">
+      <string>Payment Received</string>
+     </property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QPushButton" name="pushButtonSubmit">
+     <property name="text">
+      <string>Submit Order</string>
+     </property>
+    </widget>
+   </item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

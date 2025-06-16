@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>TaskProgressDialog</class>
+ <widget class="QDialog" name="TaskProgressDialog">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>800</width><height>500</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Task Progress</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item><widget class="QLabel" name="labelSelectTask"><property name="text"><string>Select Task:</string></property></widget></item>
+   <item><widget class="QComboBox" name="comboBoxTask"/></item>
+   <item><widget class="QLabel" name="labelProgress"><property name="text"><string>Progress (%):</string></property></widget></item>
+   <item><widget class="QSlider" name="sliderProgress"><property name="orientation"><enum>Qt::Horizontal</enum></property></widget></item>
+   <item><widget class="QPushButton" name="pushButtonUpdate"><property name="text"><string>Update</string></property></widget></item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
